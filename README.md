@@ -37,13 +37,14 @@ A collaborative AI-powered UPI fraud detection project using Python, Flask and G
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=kritipandey25&theme=radical)
 
----
-
-<p align="center">
-✨ Learning today, building tomorrow. ✨
-</p>
 ### 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kritipandey25/kritipandey25/output/snake.svg" alt="Contribution Snake Animation" />
+</p>
+
+---
+
+<p align="center">
+✨ Learning today, building tomorrow. ✨
 </p>
