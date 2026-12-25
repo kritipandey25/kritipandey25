@@ -1,8 +1,6 @@
-<h1 align="center">Hi 👋, I'm Kriti Pandey</h1>
-
-<h3 align="center">
-Engineering Student | Aspiring Developer | AI Enthusiast
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kriti+Pandey!;First-Year+Engineering+Student;Exploring+AI+%26+Development;Learning+Today%2C+Building+Tomorrow" alt="Typing SVG" />
+</p>
 
 ---
 
