@@ -35,7 +35,7 @@ A collaborative AI-powered UPI fraud detection project using Python, Flask and G
 
 ### 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kritipandey25&show_icons=true&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=kritipandey25&theme=radical)
 
 ---
 
