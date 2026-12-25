@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:55308B,100:C084FC&height=200&section=header&text=Kriti%20Pandey&fontSize=50&fontColor=ffffff&desc=Learning%20Today%2C%20Building%20Tomorrow&descSize=18&descAlignY=65)
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kriti+Pandey!;First-Year+Engineering+Student;Exploring+AI+%26+Development;Learning+Today%2C+Building+Tomorrow" alt="Typing SVG" />
 </p>
